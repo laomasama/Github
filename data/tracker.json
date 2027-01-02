@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T13:34:58.527Z",
+  "updated": "2027-01-02T19:58:11.829Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -2338,7 +2338,7 @@
         "forks": 3,
         "openIssues": 1,
         "createdAt": "2026-11-20T22:59:15Z",
-        "pushedAt": "2027-01-02T07:01:54Z",
+        "pushedAt": "2027-01-02T16:33:31Z",
         "commits7d": 19,
         "archived": false,
         "missing": false,
@@ -2346,7 +2346,7 @@
       },
       "assessedAt": "2026-11-22",
       "assessedBy": "claude",
-      "readmeSha": "7c940c8d2392a79206fe4f9ce3866109b86960a483aee55381e4674e243fc155",
+      "readmeSha": "818e35c3079c14a5c90eb5c8cfc892714b8bac964c2d3c449533e7b9b4a0d134",
       "claims": [
         {
           "milestone": "playable",
@@ -2500,7 +2500,7 @@
       "verification": "self-reported",
       "stats": {
         "stars": 63,
-        "forks": 5,
+        "forks": 4,
         "openIssues": 3,
         "createdAt": "2026-11-21T16:49:38Z",
         "pushedAt": "2026-11-29T15:28:54Z",
@@ -2828,7 +2828,7 @@
         "openIssues": 1,
         "createdAt": "2026-11-23T02:45:46Z",
         "pushedAt": "2027-01-01T06:09:15Z",
-        "commits7d": 1,
+        "commits7d": 0,
         "archived": false,
         "missing": false
       },
@@ -3334,7 +3334,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1448,
+        "stars": 1450,
         "pushedAt": "2027-01-01T19:33:46Z"
       }
     },
@@ -14438,36 +14438,63 @@
       "pushedAt": "2027-01-01T08:21:27Z"
     },
     {
-      "repo": "DinosaurPlanetRecomp/dino-recomp",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2027-01-02",
-      "pushedAt": "2026-12-25T23:44:56Z"
-    },
-    {
       "repo": "gitlab.com/RekGRpth/pgtap",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
       "seenAt": "2027-01-02",
       "pushedAt": "2027-01-02T06:08:08.934Z"
+    },
+    {
+      "repo": "JohnPortBox/J-BOX",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2027-01-02",
+      "pushedAt": "2027-01-02T15:20:47Z"
+    },
+    {
+      "repo": "sugyua/gta6-ports-launcher",
+      "reason": "thin (substance 34)",
+      "auto": true,
+      "seenAt": "2027-01-02",
+      "pushedAt": "2027-01-02T19:32:28Z"
+    },
+    {
+      "repo": "abhi245y/ps5-vipd",
+      "reason": "thin (substance 18)",
+      "auto": true,
+      "seenAt": "2027-01-02",
+      "pushedAt": "2027-01-02T18:22:57Z"
+    },
+    {
+      "repo": "gurssagar/strix-engine",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2027-01-02",
+      "pushedAt": "2027-01-02T19:35:56Z"
+    },
+    {
+      "repo": "siuming566/Lichii-Classic",
+      "reason": "fork",
+      "auto": true,
+      "seenAt": "2027-01-02",
+      "pushedAt": "2027-01-01T05:31:17Z"
+    },
+    {
+      "repo": "JamesKempDev/Blood-Arcade",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2027-01-02",
+      "pushedAt": "2027-01-02T19:52:39Z"
+    },
+    {
+      "repo": "DinosaurPlanetRecomp/dino-recomp",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2027-01-02",
+      "pushedAt": "2026-12-25T23:44:56Z"
     }
   ],
   "changes": [
-    {
-      "date": "2027-01-02",
-      "kind": "new",
-      "text": "Scout spotted lukinhasnojento/gta6-port-knowledge (possible effort, substance 54)."
-    },
-    {
-      "date": "2027-01-02",
-      "kind": "new",
-      "text": "Scout spotted sugyua/gta6-ports-launcher (tool, substance 59)."
-    },
-    {
-      "date": "2027-01-02",
-      "kind": "new",
-      "text": "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 70)."
-    },
     {
       "date": "2027-01-02",
       "kind": "new",
@@ -14487,6 +14514,16 @@
       "date": "2027-01-02",
       "kind": "new",
       "text": "Scout spotted MrcVnz/morelarpvnz-amd (possible effort, substance 84)."
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "new",
+      "text": "Scout spotted sunsetcomp/LarpX (possible effort, substance 60)."
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "new",
+      "text": "Scout spotted ace-True/gta6-recomp-fix (possible effort, substance 37)."
     },
     {
       "date": "2027-01-02",
@@ -14571,7 +14608,7 @@
     {
       "date": "2027-01-02",
       "kind": "new",
-      "text": "Scout spotted CaullenOmdahl/axion-fluxer-bot (possible effort, substance 98)."
+      "text": "Scout spotted CaullenOmdahl/axion-fluxer-bot (possible effort, substance 92)."
     },
     {
       "date": "2027-01-02",
@@ -14676,6 +14713,16 @@
     {
       "date": "2027-01-02",
       "kind": "new",
+      "text": "Scout spotted spacexjr/Netherite (possible effort, substance 83)."
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "new",
+      "text": "Scout spotted ilnnil/cnf2open (possible effort, substance 71)."
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "new",
       "text": "Scout spotted BMCBL/WineGDK (possible effort, substance 68)."
     },
     {
@@ -14686,17 +14733,7 @@
     {
       "date": "2027-01-02",
       "kind": "new",
-      "text": "Scout spotted ilnnil/cnf2open (possible effort, substance 63)."
-    },
-    {
-      "date": "2027-01-02",
-      "kind": "new",
       "text": "Scout spotted LinkLinLink/cnf-owned-addon (possible effort, substance 40)."
-    },
-    {
-      "date": "2027-01-02",
-      "kind": "new",
-      "text": "Scout spotted spacexjr/Netherite (possible effort, substance 83)."
     },
     {
       "date": "2027-01-02",
@@ -14731,12 +14768,12 @@
     {
       "date": "2027-01-02",
       "kind": "new",
-      "text": "Scout spotted baragouinneur/ViceVI (possible effort, substance 84)."
+      "text": "Scout spotted letilav0/VISE-Studio (tool, substance 63)."
     },
     {
       "date": "2027-01-02",
       "kind": "new",
-      "text": "Scout spotted letilav0/VISE-Studio (tool, substance 63)."
+      "text": "Scout spotted baragouinneur/ViceVI (possible effort, substance 84)."
     },
     {
       "date": "2027-01-02",
@@ -14746,7 +14783,7 @@
     {
       "date": "2027-01-02",
       "kind": "new",
-      "text": "Scout spotted Nazzgy/Blender-Tools-VI (possible effort, substance 62)."
+      "text": "Scout spotted Nazzgy/Blender-Tools-VI (possible effort, substance 59)."
     },
     {
       "date": "2027-01-02",
@@ -14807,6 +14844,11 @@
       "date": "2027-01-02",
       "kind": "new",
       "text": "Scout spotted SentinelInteractive/SentinelVI (tool, substance 35)."
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "new",
+      "text": "Scout spotted anoxxymane/Jasonifier (possible effort, substance 41)."
     },
     {
       "date": "2027-01-02",
@@ -15239,12 +15281,47 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2027-01-02T13:34:58.527Z",
-    "lastSummary": "16 refreshed, 1 READMEs changed, 172 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2027-01-02T13:34:58.527Z",
+    "lastRun": "2027-01-02T19:58:11.829Z",
+    "lastSummary": "16 refreshed, 1 READMEs changed, 177 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2027-01-02T19:58:11.829Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "GTA 6 developer reveals Rockstar didn't originally plan to bring back one of GTA's most iconic characters",
+      "outlet": "Notebookcheck",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMzhYeWdyTE9NbS1mWkNSaVI4LTdJS1p6SUxQUDVyUGh6eDVDYnBIRGt3Y0ltM2t3QVd2Tm93NTl0dTBxU0dGYVlHbTFBNnZ0UllOdEFGbUZsLXh0WGxjOVVmYThxcXAzUW43RllUQUtCbVRLdEZQRHNpYnZESVVoOW5DekxVcHU1blBaNnI4YXdxWWFOa0k3LVdJZjRqMXFQTWdfSG15a2wyTXQxYnp1Si1xWUNOUHI2dC0xNmtyRmowbmk3WWl3MXpsSVZLal9IRnl1ZEZ3VkFicGxWbmhKVWxyeG0?oc=5",
+      "date": "2027-01-02T18:13:00.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 PC Window: 4 Sources, 0 Rockstar Confirmations",
+      "outlet": "shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY0JGa2NFcDhmZldweE51SWlFNElJZnI0b3I5RzhDbkpUb0QyOE52d2hWRU5Wd1Z1XzhFS0NSV1ZFcU9mVzVYbUpsSGN2TDdKY2NJQjlYa3BlUThTUng3Y2EtdDUtZEJuTU1MMnB2Tm1JNVNEMHhPSlpaTVhPTFBMbmIyZUpXdjlOZzBGWm1ZVWM1VzJVZ0Vz?oc=5",
+      "date": "2027-01-02T16:31:03.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Grand Theft Auto VI PC developer CNF has revealed plans for an upcoming patch for AMD and NVIDIA graphics cards.",
+      "outlet": "GameGPU",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObURiejBnV3B4TnpWWC04eVk1cXM0TWw1M1JCM1p3dGxUcG9lbmxKdmxVTjlES2RFbm1NRF83cXRFT3I3WUxEVDBLU1Rqa1owbEt3X2JlMEJVekFBVGhkQUZWWWxQRTYtOFl6aTZKN1ZYeEtPU0JVT0dBRUp1ZnFoMzduMnBSd3pldjlTQTYwUXF3YWpLRjE1U3F2QTFWTmt1LW4yWUQ2VjZUUlpIdEw0aU1fWjFsREFnWVZDRHNEcmNvdXlQX2V6ZnVwMUh0Zw?oc=5",
+      "date": "2027-01-02T14:58:58.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Take-Two CEO May Reveal More About GTA 6 on PC or GTA 6 Online Next Week on CES 2027",
+      "outlet": "EGW.News",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTThsV3NkVEdPa0wwSDBGTEs2c3dCRnFSdmk3UFprYXRqR1JHLVNVYXQwZTlERlBRaHU1MXE1bzZHZ3dOSk5JQm1raURYekhWS3BmX3BOSUJHQ2RmQ09KOWYxYVFOTUZIYmlnd1YtT1NJUGdGZlRpdnJWSGpxNlkxOWlQZ1VJWWFTdXBMdmEwWkhKdmM?oc=5",
+      "date": "2027-01-02T13:40:52.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 Fans Hope To See PC Port Announcement At CES 2027",
+      "outlet": "Tech4Gamers",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoYTRkUFU5bW9DaFVrWF94TklpX3B6dFhNYmNHaDd1YlM4alVfQWtma3FHNnBtN3I4ekN6NnNCc2FHSzRSdDR3NUpJSEpYVXlUQUFrenpkNGQ0MFFVNTczYXdqRFRNNFJ4VEJYcEN5MU9za181Nk9NbA?oc=5",
+      "date": "2027-01-02T13:39:27.000Z",
+      "via": "Google News"
+    },
     {
       "title": "GTA VI Leaker Cyberleek Remains Unidentified as Fake PC Downloads Spread Malware",
       "outlet": "Windows Forum",
@@ -15271,6 +15348,13 @@
       "outlet": "The Express Tribune",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNmNCMWtqeFMtUmd0R1EyUTlQNC1zenE3UEhVd1JPb0JaSkJnbjFBb1d3TEZ0TW5TdnRSd29LR21tdnFOLUJTY0VtSjA2aFBYemNucW5uOVBvVDQzQUdqLWpWeTRPenBoZWFzdEFFRUw1QU52cUZRWVhQNU5NX3d6dWRlNFB1TU5ILTVHRGZuQmdvSm5jeThPT1d6c0dtUFB0MF9RdENEbTBtekF2ZHI5eTdpWUFhOUNnVlZNZ05Uc3pHQdIBygFBVV95cUxNUFdFVDJKcUhzcmc0TnctQnQ0Y0h6a3VxMzhMYmRnS1BYZmNRR2M1ODI5aEF4QUlVYVFEYWFtNzFfSk1CQUlXc1pFb01iMWRUdkR3bFN5Zm9vUzMxVEVEM2M5amhBSkxsUzhoTjBDd0d6VHc3SmxQWEUyOU1uei1WelRKMXJGQ3RBeU5TTHJrUEFIeDNMRFE4T2dkZ0lUcDJpZVJGMlEzZWI4TzVicl9ONGxJeGtLQVQtNTJJczUtYThteENxSFJWaUR3?oc=5",
       "date": "2027-01-02T11:14:32.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 PC Port Rumor: What CES 2027 and the SixM Filing Actually Confirm",
+      "outlet": "gadget.qoo10.co.id",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQzQxdENwWlBoOEEzY1o0QkNNQ0ZYUlNOUmFmZEhQM0FEMGJBY213b1NxdXJnZXFxb0ZkaWJyOVBfQ0dubUdYOGVPM0NnLTZkWF9HSnZPeDJWR1J2UkZfN2NqQ0RiZmFSam5EbjZzWkNpaGRhTXRuZkNHdzM5Q0l6cWxHcG83QnluTEVSSkZGWEkxX0JWMHdYZGxiZlJrSzVkY1kzWUpYSHNvaW9NQmUzalh3?oc=5",
+      "date": "2027-01-02T10:33:07.000Z",
       "via": "Google News"
     },
     {
@@ -15393,6 +15477,13 @@
       "via": "Google News"
     },
     {
+      "title": "GTA Vice City Stories gets 6-player story co-op on PC, and even revives 10 PSP-only modes",
+      "outlet": "Notebookcheck",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR3BocFh5RTZWeTRvbjJpUUdFaFBQNEY0LVE1X1k1QnpBUkdTZTdybVliQnpBQjJEdVpocHhPN3BPNmZ3aUZFSGdJWmJ5bm9LdGxmY1YwSExBcGtWMkFRWjdvSkxUR05Yd1FXeVd4NGZiamtLQzNuWFV4a2lvVjZQWl8tQjR3QmwzTWxabW5GSmtwbUtNRnV2UExZLU5SaG5kVTc3Y1l4Wnl2MFQ1UmVaMWduR3FCZEdJZFhWUWhMTDFoQlNSakFwQ2dQM0RrQQ?oc=5",
+      "date": "2027-01-01T13:03:00.000Z",
+      "via": "Google News"
+    },
+    {
       "title": "Warning issued over malware distributed impersonating unofficial GTA 6 PC version",
       "outlet": "게임메카",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05cGJaWTRzcG5FMC1KUFlKXzl5SzZHMHNVX2x5aDVwdlhOR0dHTlFES2FiU1MyeXBIc21RbmhCaVMtd1BlYzFhUkdJMlBYNk45ekFaQ3RPek9XWjk0?oc=5",
@@ -15404,55 +15495,6 @@
       "outlet": "The Times of India",
       "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQR3NESW1rSzhOYmpkalc3a1Q0ZmJBTkxDeHFlVDRVT2N6M3NYaEsyT3AyNWJEWVlsa0RhQXpzQjVEMnNremZ4bVBIOFByQmdGaUdnMGdlZTlfU1k4VGotcm5qQnBCQlFCTmpsZmphT0tiaVBoOU1IVXV2Wl94ZG5ibU4taWw3elh2dmxwQUhmbHY5ZS15Zi1YSDBqc0IwSVV6VW0zTTRoYjFfVUtwQzY0TFppVmxKSC0xdmtWT2xrMkFDeXNwNFJLcTdSNlUxYm96anVGSm45M2VaSkpqNnFEN20wenUxMnFNVXo5dldjdGxHWmZlaktUSG9ELTY4Q3U0RjVDdVNMZ2tuTzAwVXdUS1BR0gGXAkFVX3lxTFBsV2xELW4zTV9KaVJGTXBmRXJ5TmZVWFRHNHhoSGZ0ZlMySmU0eEVKNEg1M2RuTjhpbE9FS0N1NXp5X2RnN0l3N3M2aFk5ZVJRUlFIMkcybE13Q25PLVFfZ251RlkyVGNHWG96VC12SEloeWNrdUtpaE4wdHZhT1NHT2lDNi15TzRwZzNrU2s1Yk5SbkRnRm0xV3ZaVW8ySm9mRHlOckdXYWtzVllaYV91bm40SWRwZ2FzQWQxTTBobDU4cUhMdGNEYTFLQWlCY3RIbjF1ZEszZUhsbklPN3V5Y3FCY0hrY3BrTTVmODBDa2NxU1BRM1lYQktjenQ1NG9aTEJGb0E3VkRhTmNtWFZ5cHN2TnVBdw?oc=5",
       "date": "2027-01-01T12:04:00.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "As GTA 6 PC and Online rumors swirl, Take-Two CEO will join CES 2027 keynote",
-      "outlet": "Notebookcheck",
-      "link": "https://www.notebookcheck.net/Fans-hope-for-GTA-6-PC-or-Online-news-from-Take-Two-CEO-at-CES-2027-keynote.1493763.0.html",
-      "date": "2027-01-01T11:16:00.000Z",
-      "via": "Bing News"
-    },
-    {
-      "title": "GTA 6 PC Release Remains Undated as Take Two Signals Plans",
-      "outlet": "Peradaban.id",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1QXB5MV9iQXJwVWkxbVhlenJ6dk5UaEdlNk1PMVVmcmhaMWtCLTc1TjlibkRDb2p5bk1mcmREOXByMmRDQ0drS2J4TEdZQ2c5cHY1bjhoSnpSS1k?oc=5",
-      "date": "2027-01-01T10:21:52.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 PC port leak suggests new release could be just weeks away as online mode gets fresh update",
-      "outlet": "GAMINGbible",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObjhXbUhQV0R5R2FjdW5NemZXMmViXzBiZTJIUzBnMlAxemJMQzBaNlE1RmFlT2hId2pQY0ZDWmpBSExIdkxCU2NjV2Y3WmdRQXk5UWMwS2pMeU4wLXZCeEVKWFBYYjBQa3FtbVhuMDFsT2huaWZwMVZoZGhGRnVCdUowTHBQZw?oc=5",
-      "date": "2027-01-01T10:00:03.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 actor sues Rockstar, claiming a main character has his face",
-      "outlet": "Notebookcheck",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc2NqRDJGTkVWV2FRd2RQWDZlTFVuM0daaGxHR09PenlJMkY3QXIxZFljUGpvZHVLR28ydXJaV1B0TElZbXNCQjgwSVpqMEdoUEJIMFViV0QweUVvR0M5R24yZG5MZ3RhcGdJajNsemZpR24tSlE1aUtCdFplWkp0d1hwRUNxeVVxLXR2cFV5WGFNM2dUYVRsaGNlODBobkhDYmpFU3kzeGY3anI4Smc?oc=5",
-      "date": "2027-01-01T08:53:00.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Does gaming finally have its own DB Cooper? GTA 6 leaker Cyberleek remains anonymous and at large",
-      "outlet": "PC Gamer on MSN",
-      "link": "https://www.msn.com/en-us/gaming/pc-games/does-gaming-finally-have-its-own-db-cooper-gta-6-leaker-cyberleek-remains-anonymous-and-at-large/ar-AA2kK9Ow",
-      "date": "2027-01-01T06:00:00.000Z",
-      "via": "Bing News"
-    },
-    {
-      "title": "Unofficial GTA 6 PC port Tequila 0.6.0 adds Max Ray Tracing and DualSense support",
-      "outlet": "TweakTown",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVlE1c3k4OWExQnM2RUh2Mk1oRmNDem42bVZNb2hfcURPd1JnSW9Zclkyb0lWb1V2OU1kR3prM0IzVTJqVkdUT1U3VTF4MnFhdFRncUtjQ1ljQURHc0dWejVBWm9LcTVBVFhFX3RDS2pfR2hmT1JwQmZfTFN1ckR3aVB0V2p0RnRZT3ZiRzNmZzQ5Ynh2ZUF4eFpFS1J5Y2V1WlExVkgxVG12emtjYWpwSkFTZHFwbXlYSmRVa0lBSEpFNWg5enhlYkJR?oc=5",
-      "date": "2027-01-01T05:30:06.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 Dataminer Says Rockstar Reduced Relationship Points",
-      "outlet": "BeritaJejaring.co.id",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Eb0NBWG53aFN4ZDNwclZ6ck9TRFE1ZVNaM2ZfUHpZTFZwbWtLcjc3MDZVQ3QwcDZia0VoVmJaRFJpelFpZnloNHZCaEJkMF9mMW42aGJRdGY1ZzNraGtJZ1JpbHpfN3U5cjVkYU1WNmVfUQ?oc=5",
-      "date": "2026-12-31T20:31:00.000Z",
       "via": "Google News"
     }
   ],
